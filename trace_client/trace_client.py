@@ -1,4 +1,4 @@
-"""trace-client 0.5.2 -- https://github.com/Stephenson-Software/trace-client-python
+"""trace-client 0.5.3.dev0 -- https://github.com/Stephenson-Software/trace-client-python
 
 One call to report that a program was used. Copy this file into a project as
 is, or vendor the package; either way there is nothing else to add. Standard
